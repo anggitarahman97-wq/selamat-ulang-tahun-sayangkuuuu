@@ -1,0 +1,158 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <audio autoplay loop>
+    <source src="aboutyou.mp3" type="audio/mp3">
+  </audio>
+
+  <section class="hero">
+
+
+    <p class="small-text">for my favorite person</p>
+
+    <h1>Happy Birthday 🤍</h1>
+
+    <p class="desc">
+     may happiness, peace,
+and beautiful things always surround you.
+    </p>
+
+    <p class="date">
+21 Mei 2004
+</p>
+
+  </section>
+
+  <section class="gallery">
+
+    <div class="photo">
+      <img src="foto 1/syng 2.jpeg">
+    </div>
+
+    <div class="photo">
+      <img src="foto 1/syng 3.jpeg">
+    </div>
+
+    <div class="photo">
+      <img src="foto 1/syng 4.jpeg">
+    </div>
+
+    <div class="photo">
+      <img src="foto 1/syng 5.jpeg">
+    </div>
+
+ 
+
+  </section>
+
+<body>
+    <script>
+function openEnvelope(){
+    document.getElementById("finalMessage").style.display = "block";
+}
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/cursor-effects@latest/dist/browser.js"></script>
+
+<script>
+new cursoreffects.fairyDustCursor({
+colors: ["#ffffff", "#d6c2a1", "#9ea9c7"]
+});
+</script>
+    <section class="ending">
+
+    <div class="envelope" onclick="openEnvelope()">
+
+        <div class="front">
+            💌
+            <p>open me</p>
+        </div>
+
+    </div>
+
+    <div class="final-message" id="finalMessage">
+
+        <img src="foto 1/syng 6.jpeg" class="ending-photo">
+
+        <h1>terima kasih sudah terlahir ke dunia inii</h1>
+
+        <p>
+            dan terima kasih sudah memberikan dede kesempatan untuk menjadi bagian dari cerita hidup sayangg
+        </p>
+
+    </div>
+
+</section>
+    <section class="love-letter">
+
+    <button class="open-btn" onclick="showLetter()">
+        open letter pliss ♡
+    </button>
+
+    <div class="letter-box" id="letterBox">
+
+        <h2>to my favorite person</h2>
+
+        <p>
+            meeting you was one of
+the most beautiful things
+life ever gave me,
+
+i hope you feel it too.
+
+apapun yang terjadi ke depannya,
+semoga sayang selalu bahagia 🤍
+            <br><br>
+            happy birthday, SAYANGGG 🤍
+        </p>
+
+    </div>
+
+</section>
+    <section class="letter">
+
+<h2>our memories</h2>
+
+<p>
+every photo here holds a moment i never want to forget.
+thank you for existing in my life.
+</p>
+
+</section>
+    <div class="stars"></div>
+    <audio id="bg-music" loop>
+    <source src="lagunya/The 1975 - About You Official.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="playMusic()">
+    ♫ play music
+  </button>
+    <script>
+function showLetter(){
+    const letter = document.getElementById("letterBox");
+
+    if(letter.style.display === "block"){
+        letter.style.display = "none";
+    } else{
+        letter.style.display = "block";
+    }
+}
+</script>
+    <script>
+     function playMusic() {
+      document.getElementById("bg-music").play();
+    }
+    </script>
+</body>
+</html>
